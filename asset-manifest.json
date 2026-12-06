@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/student-result-app/static/css/main.b030e091.css",
+    "main.js": "/student-result-app/static/js/main.f5ad6314.js",
+    "index.html": "/student-result-app/index.html",
+    "main.b030e091.css.map": "/student-result-app/static/css/main.b030e091.css.map",
+    "main.f5ad6314.js.map": "/student-result-app/static/js/main.f5ad6314.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b030e091.css",
+    "static/js/main.f5ad6314.js"
+  ]
+}
